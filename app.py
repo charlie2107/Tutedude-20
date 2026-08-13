@@ -20,7 +20,7 @@ df.info()
 print("\nMissing Values:")
 print(df.isnull().sum())
 print("\nPotential Text Columns:")
-text_columns = df.select_dtypes(include="object").columns.tolist()
+text_columns = df.select_dtypes(include=["str"]).columns.tolist()
 print(text_columns)
 
 import re
@@ -108,3 +108,14 @@ if st.button("Recommend"):
 
     for movie in recommendations:
         st.write(movie)
+
+
+
+## Final Validation
+
+## The deployed Streamlit application was tested using multiple movie selections.
+ ## Recommendations were generated successfully for different movies.
+
+### Deployed Application
+
+## https://tutedude-20.onrender.com/
